@@ -6,7 +6,7 @@ import requests
 from bs4 import BeautifulSoup
 
 # Prompt user for start URL and local folder
-START_URL = input("Enter start URL (e.g. https://expert-themes.com/html/constrc/index-1.html): ").strip()
+START_URL = input("Enter start URL (e.g. https://example.com/index.html): ").strip()
 if not START_URL:
     print("No URL entered. Exiting.")
     raise SystemExit(1)
